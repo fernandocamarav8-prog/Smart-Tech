@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Loja Smart Tech Brasil</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff;
+}
+
+header {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #ffffff;
+  color: #222;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ff512f;
+}
+
+.btn {
+  display: block;
+  margin-top: 15px;
+  background: linear-gradient(45deg, #ff512f, #f09819);
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Smart Tech Brasil</h1>
+  <p>Tecnologia, conforto e praticidade para todo o Brasil</p>
+</header>
+
+<div class="container">
+  <div class="products">
+
+    <!-- SMARTWATCH -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b" alt="Smartwatch">
+      <h3>Relógio Inteligente X9</h3>
+      <p>Monitore saúde, exercícios e receba notificações no pulso.</p>
+      <div class="price">R$ 129,90</div>
+      <a class="btn" href="LINK_PAGAMENTO_SMARTWATCH">Comprar agora</a>
+    </div>
+
+    <!-- FONE BLUETOOTH -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1585386959984-a41552231693" alt="Fone Bluetooth">
+      <h3>Fone Bluetooth Premium</h3>
+      <p>Som potente, conexão rápida e bateria durável.</p>
+      <div class="price">R$ 99,90</div>
+      <a class="btn" href="LINK_PAGAMENTO_FONE">Comprar agora</a>
+    </div>
+
+    <!-- CAMERA WIFI -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04" alt="Camera WiFi">
+      <h3>Mini Câmera Wi-Fi</h3>
+      <p>Segurança para sua casa com acesso pelo celular.</p>
+      <div class="price">R$ 199,90</div>
+      <a class="btn" href="LINK_PAGAMENTO_CAMERA">Comprar agora</a>
+    </div>
+
+    <!-- MASSAGEADOR -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604909053158-07bbd5f1d9c5" alt="Massageador">
+      <h3>Massageador Elétrico</h3>
+      <p>Alívio muscular e relaxamento no dia a dia.</p>
+      <div class="price">R$ 149,90</div>
+      <a class="btn" href="LINK_PAGAMENTO_MASSAGEADOR">Comprar agora</a>
+    </div>
+
+    <!-- PET -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1601758123927-1967c55f06b5" alt="Bebedouro Pet">
+      <h3>Bebedouro Automático Pet</h3>
+      <p>Água sempre limpa e fresca para seu pet.</p>
+      <div class="price">R$ 159,90</div>
+      <a class="btn" href="LINK_PAGAMENTO_PET">Comprar agora</a>
+    </div>
+
+    <!-- PRODUTO DIGITAL -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581091012184-5c7a5a1a8b2b" alt="Guia Digital">
+      <h3>Guia Prático do Smartwatch (PDF)</h3>
+      <p>Aprenda a usar todas as funções e economizar bateria.</p>
+      <div class="price">R$ 19,90</div>
+      <a class="btn" href="LINK_PAGAMENTO_PDF">Comprar agora</a>
+    </div>
+
+  </div>
+</div>
+
+<div class="footer">
+  © 2026 – Smart Tech Brasil • Compra segura • Envio para todo o Brasil
+</div>
+
+</body>
+</html>
